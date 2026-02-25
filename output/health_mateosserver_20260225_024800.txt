@@ -1,0 +1,71 @@
+Timestamp: Wed Feb 25 02:48:00 AM UTC 2026
+Hostname: mateosserver
+Kernel: 6.8.0-100-generic
+Uptime: up 21 hours, 38 minutes
+
+--- CPU Usage (Top 10 Processes) ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+mmelgoza    1823  4.4 20.1 5480352 805800 ?      Rsl  Feb24  58:01 /usr/bin/gnome-shell
+mmelgoza    3071  0.2  2.0 667352 83016 ?        Ssl  Feb24   3:40 /usr/libexec/gnome-terminal-server
+root       20045  0.1  0.0      0     0 ?        I    02:41   0:00 [kworker/u8:1-events_unbound]
+systemd+     602  0.0  0.1  17228  6992 ?        Ss   Feb24   0:44 /usr/lib/systemd/systemd-oomd
+mmelgoza    1912  0.0  0.2 387000 11840 ?        Ssl  Feb24   0:40 /usr/bin/ibus-daemon --panel disable
+root       19881  0.0  0.0      0     0 ?        I    02:19   0:00 [kworker/u8:5-events_power_efficient]
+root       20199  0.0  0.0      0     0 ?        I    02:47   0:00 [kworker/u8:0-flush-252:0]
+root       19804  0.0  0.0      0     0 ?        I    02:09   0:00 [kworker/0:1-events]
+root           1  0.0  0.3  23184 13452 ?        Ss   Feb24   0:23 /sbin/init
+mmelgoza   19941  0.0  1.8 2959720 74912 ?       Sl   02:25   0:00 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       578Mi       155Mi       2.0Gi       2.3Gi
+Swap:          2.7Gi       268Ki       2.7Gi
+
+--- Top Memory Consumers ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+mmelgoza    1823  4.4 20.1 5480352 805800 ?      Ssl  Feb24  58:01 /usr/bin/gnome-shell
+mmelgoza    2372  0.0  2.5 1421768 100580 ?      Sl   Feb24   0:00 /usr/libexec/mutter-x11-frames
+mmelgoza    3071  0.2  2.0 667352 83016 ?        Ssl  Feb24   3:40 /usr/libexec/gnome-terminal-server
+mmelgoza    2297  0.0  2.0 648376 82828 ?        Ssl  Feb24   0:00 /usr/libexec/gsd-xsettings
+mmelgoza   19941  0.0  1.8 2959720 74912 ?       Sl   02:25   0:00 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+
+--- USB Devices ---
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 0627:0001 Adomax Technology Co., Ltd QEMU Tablet
+Bus 001 Device 003: ID 0627:0001 Adomax Technology Co., Ltd QEMU Tablet
+Bus 001 Device 004: ID 0627:0001 Adomax Technology Co., Ltd QEMU Tablet
+Bus 001 Device 005: ID 0409:55aa NEC Corp. Hub
+Bus 001 Device 006: ID 46f4:0001 QEMU QEMU USB HARDDRIVE
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+
+--- Network Interfaces ---
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 66:08:0c:07:2b:35 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.64.3/24 brd 192.168.64.255 scope global dynamic noprefixroute enp0s1
+       valid_lft 2124sec preferred_lft 2124sec
+    inet6 fdd7:487e:91bf:5c1c:8a31:11de:cca3:340e/64 scope global temporary dynamic 
+       valid_lft 542127sec preferred_lft 23655sec
+    inet6 fdd7:487e:91bf:5c1c:6408:cff:fe07:2b35/64 scope global dynamic mngtmpaddr 
+       valid_lft 2591917sec preferred_lft 604717sec
+    inet6 fe80::6408:cff:fe07:2b35/64 scope link 
+       valid_lft forever preferred_lft forever
+
+--- Recent Kernel Messages (Last 20) ---
+
+--- Failed Systemd Services ---
+  UNIT                                 LOAD   ACTIVE SUB    DESCRIPTION
+● systemd-networkd-wait-online.service loaded failed failed Wait for Network to be Configured
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+1 loaded units listed.
