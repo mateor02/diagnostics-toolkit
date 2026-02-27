@@ -1,11 +1,8 @@
 #!/bin/bash
+# Master diagnostics runner — menu for all toolkit scripts
 
-# $0 - the scripts own path, like ./scripts/run_diagnostics.sh
-# dirname #0 - dirname stripts the filename and gives you just the directory, so dirname ./scripts/run_diagnostics.sh returns ./scripts
-# cd $(dirname $0) changes into that directory so now we are in ./scripts
-# && means if the cd succeeded, then do the next command
-# pwd prints the absolute path of where we are now, so something like /home/mmelgoza/diagnostics-toolkit/scripts
-# the outer $(...) captures that path and stores it in SCRIPT_DIR
+# Get absolute path to scripts directory regardless of where this is run from
+# dirname "$0" gets the script's directory, cd into it, pwd gives full path
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 echo "=============================="
@@ -24,7 +21,7 @@ read -p "Select option [1-6]: " CHOICE
 case $CHOICE in
 	1) bash "$SCRIPT_DIR/generate_sample_logs.sh" ;;
 	2) read -p "Log file path [sample-logs/infotainment.log]: " LOG
-	   bash "SCRIPT_DIR/log_analyzer.sh" "${LOG:-sample-logs/infotainment.log}" ;;
+	   bash "$SCRIPT_DIR/log_analyzer.sh" "${LOG:-sample-logs/infotainment.log}" ;;
 	3) bash "$SCRIPT_DIR/system_health.sh" ;;
 	4) read -p "Process name to watch: " PROC
 	   bash "$SCRIPT_DIR/process_watchdog.sh" "$PROC" ;;
