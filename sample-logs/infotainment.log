@@ -1,500 +1,500 @@
-[2026-02-21 00:01:24] [INFO] [display-manager] Configuration loaded
-[2026-02-21 00:01:38] [INFO] [bluetooth-ctrl] Configuration loaded
-[2026-02-21 00:01:52] [ERROR] [display-manager] Failed to connect to service
-[2026-02-21 00:02:06] [INFO] [system-updater] Service started successfully
-[2026-02-21 00:02:20] [CRITICAL] [media-player] Out of memory
-[2026-02-21 00:02:34] [ERROR] [touch-input] Null pointer exception
-[2026-02-21 00:02:48] [INFO] [nav-module] Service started successfully
-[2026-02-21 00:03:02] [WARN] [display-manager] High memory usage detected
-[2026-02-21 00:03:16] [INFO] [media-player] Cache refreshed
-[2026-02-21 00:03:30] [INFO] [audio-service] Configuration loaded
-[2026-02-21 00:03:44] [ERROR] [bluetooth-ctrl] Failed to connect to service
-[2026-02-21 00:03:58] [INFO] [media-player] Heartbeat OK
-[2026-02-21 00:04:12] [INFO] [media-player] Render cyle completed
-[2026-02-21 00:04:26] [WARN] [nav-module] Buffer near capacity
-[2026-02-21 00:04:40] [WARN] [wifi-manager] Deprecated API call detected
-[2026-02-21 00:04:54] [INFO] [display-manager] Cache refreshed
-[2026-02-21 00:05:08] [WARN] [nav-module] Deprecated API call detected
-[2026-02-21 00:05:22] [WARN] [touch-input] Buffer near capacity
-[2026-02-21 00:05:36] [INFO] [display-manager] Cache refreshed
-[2026-02-21 00:05:50] [WARN] [system-updater] Buffer near capacity
-[2026-02-21 00:06:04] [CRITICAL] [bluetooth-ctrl] Display driver crash
-[2026-02-21 00:06:18] [CRITICAL] [display-manager] Out of memory
-[2026-02-21 00:06:32] [INFO] [display-manager] Configuration loaded
-[2026-02-21 00:06:46] [WARN] [audio-service] Deprecated API call detected
-[2026-02-21 00:07:00] [INFO] [audio-service] Service started successfully
-[2026-02-21 00:07:14] [INFO] [nav-module] Configuration loaded
-[2026-02-21 00:07:28] [CRITICAL] [audio-service] Display driver crash
-[2026-02-21 00:07:42] [WARN] [media-player] Deprecated API call detected
-[2026-02-21 00:07:56] [WARN] [media-player] Retry attempt initiated
-[2026-02-21 00:08:10] [WARN] [touch-input] Response time exceeded threshold
-[2026-02-21 00:08:24] [ERROR] [wifi-manager] Authentication failed
-[2026-02-21 00:08:38] [WARN] [display-manager] Retry attempt initiated
-[2026-02-21 00:08:52] [INFO] [audio-service] Heartbeat OK
-[2026-02-21 00:09:06] [ERROR] [audio-service] Failed to connect to service
-[2026-02-21 00:09:20] [INFO] [touch-input] Configuration loaded
-[2026-02-21 00:09:34] [CRITICAL] [audio-service] Display driver crash
-[2026-02-21 00:09:48] [INFO] [audio-service] Cache refreshed
-[2026-02-21 00:10:02] [INFO] [wifi-manager] Service started successfully
-[2026-02-21 00:10:16] [INFO] [audio-service] Cache refreshed
-[2026-02-21 00:10:30] [INFO] [audio-service] Service started successfully
-[2026-02-21 00:10:44] [WARN] [system-updater] Buffer near capacity
-[2026-02-21 00:10:58] [INFO] [media-player] Heartbeat OK
-[2026-02-21 00:11:12] [INFO] [system-updater] Configuration loaded
-[2026-02-21 00:11:26] [INFO] [display-manager] Connection established
-[2026-02-21 00:11:40] [INFO] [audio-service] Connection established
-[2026-02-21 00:11:54] [WARN] [wifi-manager] Response time exceeded threshold
-[2026-02-21 00:12:08] [INFO] [wifi-manager] Configuration loaded
-[2026-02-21 00:12:22] [WARN] [wifi-manager] Response time exceeded threshold
-[2026-02-21 00:12:36] [INFO] [touch-input] Configuration loaded
-[2026-02-21 00:12:50] [INFO] [media-player] Configuration loaded
-[2026-02-21 00:13:04] [INFO] [nav-module] Cache refreshed
-[2026-02-21 00:13:18] [INFO] [audio-service] Service started successfully
-[2026-02-21 00:13:32] [INFO] [bluetooth-ctrl] Render cyle completed
-[2026-02-21 00:13:46] [INFO] [bluetooth-ctrl] Cache refreshed
-[2026-02-21 00:14:00] [INFO] [wifi-manager] Service started successfully
-[2026-02-21 00:14:14] [WARN] [bluetooth-ctrl] Buffer near capacity
-[2026-02-21 00:14:28] [INFO] [display-manager] Configuration loaded
-[2026-02-21 00:14:42] [INFO] [media-player] Service started successfully
-[2026-02-21 00:14:56] [INFO] [display-manager] Render cyle completed
-[2026-02-21 00:15:10] [INFO] [system-updater] Configuration loaded
-[2026-02-21 00:15:24] [INFO] [bluetooth-ctrl] Service started successfully
-[2026-02-21 00:15:38] [WARN] [bluetooth-ctrl] High memory usage detected
-[2026-02-21 00:15:52] [CRITICAL] [wifi-manager] Out of memory
-[2026-02-21 00:16:06] [WARN] [touch-input] Retry attempt initiated
-[2026-02-21 00:16:20] [WARN] [audio-service] High memory usage detected
-[2026-02-21 00:16:34] [WARN] [display-manager] Response time exceeded threshold
-[2026-02-21 00:16:48] [INFO] [display-manager] Render cyle completed
-[2026-02-21 00:17:02] [INFO] [bluetooth-ctrl] Cache refreshed
-[2026-02-21 00:17:16] [ERROR] [touch-input] Failed to connect to service
-[2026-02-21 00:17:30] [INFO] [audio-service] Configuration loaded
-[2026-02-21 00:17:44] [ERROR] [system-updater] Null pointer exception
-[2026-02-21 00:17:58] [INFO] [media-player] Configuration loaded
-[2026-02-21 00:18:12] [CRITICAL] [system-updater] Kernel panic detected
-[2026-02-21 00:18:26] [CRITICAL] [audio-service] Out of memory
-[2026-02-21 00:18:40] [INFO] [media-player] Render cyle completed
-[2026-02-21 00:18:54] [INFO] [display-manager] Heartbeat OK
-[2026-02-21 00:19:08] [INFO] [nav-module] Heartbeat OK
-[2026-02-21 00:19:22] [INFO] [media-player] Heartbeat OK
-[2026-02-21 00:19:36] [WARN] [wifi-manager] Buffer near capacity
-[2026-02-21 00:19:50] [CRITICAL] [audio-service] Display driver crash
-[2026-02-21 00:20:04] [INFO] [nav-module] Heartbeat OK
-[2026-02-21 00:20:18] [INFO] [wifi-manager] Heartbeat OK
-[2026-02-21 00:20:32] [WARN] [system-updater] High memory usage detected
-[2026-02-21 00:20:46] [WARN] [bluetooth-ctrl] Response time exceeded threshold
-[2026-02-21 00:21:00] [ERROR] [display-manager] Failed to connect to service
-[2026-02-21 00:21:14] [INFO] [media-player] Heartbeat OK
-[2026-02-21 00:21:28] [INFO] [media-player] Heartbeat OK
-[2026-02-21 00:21:42] [INFO] [touch-input] Configuration loaded
-[2026-02-21 00:21:56] [WARN] [touch-input] Retry attempt initiated
-[2026-02-21 00:22:10] [INFO] [touch-input] Service started successfully
-[2026-02-21 00:22:24] [INFO] [touch-input] Render cyle completed
-[2026-02-21 00:22:38] [INFO] [media-player] Heartbeat OK
-[2026-02-21 00:22:52] [INFO] [touch-input] Heartbeat OK
-[2026-02-21 00:23:06] [INFO] [audio-service] Configuration loaded
-[2026-02-21 00:23:20] [INFO] [system-updater] Service started successfully
-[2026-02-21 00:23:34] [INFO] [nav-module] Connection established
-[2026-02-21 00:23:48] [INFO] [wifi-manager] Render cyle completed
-[2026-02-21 00:24:02] [WARN] [bluetooth-ctrl] Buffer near capacity
-[2026-02-21 00:24:16] [WARN] [audio-service] Deprecated API call detected
-[2026-02-21 00:24:30] [INFO] [touch-input] Configuration loaded
-[2026-02-21 00:24:44] [ERROR] [touch-input] File not found
-[2026-02-21 00:24:58] [ERROR] [bluetooth-ctrl] Timeout waiting for response
-[2026-02-21 00:25:12] [WARN] [nav-module] Deprecated API call detected
-[2026-02-21 00:25:26] [INFO] [audio-service] Connection established
-[2026-02-21 00:25:40] [INFO] [nav-module] Heartbeat OK
-[2026-02-21 00:25:54] [WARN] [audio-service] High memory usage detected
-[2026-02-21 00:26:08] [INFO] [wifi-manager] Heartbeat OK
-[2026-02-21 00:26:22] [WARN] [audio-service] Response time exceeded threshold
-[2026-02-21 00:26:36] [INFO] [touch-input] Configuration loaded
-[2026-02-21 00:26:50] [WARN] [wifi-manager] Buffer near capacity
-[2026-02-21 00:27:04] [CRITICAL] [wifi-manager] Out of memory
-[2026-02-21 00:27:18] [WARN] [media-player] Retry attempt initiated
-[2026-02-21 00:27:32] [INFO] [nav-module] Heartbeat OK
-[2026-02-21 00:27:46] [WARN] [display-manager] High memory usage detected
-[2026-02-21 00:28:00] [WARN] [bluetooth-ctrl] Deprecated API call detected
-[2026-02-21 00:28:14] [INFO] [wifi-manager] Configuration loaded
-[2026-02-21 00:28:28] [INFO] [nav-module] Service started successfully
-[2026-02-21 00:28:42] [ERROR] [audio-service] Authentication failed
-[2026-02-21 00:28:56] [WARN] [display-manager] Deprecated API call detected
-[2026-02-21 00:29:10] [WARN] [media-player] Retry attempt initiated
-[2026-02-21 00:29:24] [INFO] [system-updater] Connection established
-[2026-02-21 00:29:38] [WARN] [audio-service] High memory usage detected
-[2026-02-21 00:29:52] [CRITICAL] [touch-input] Out of memory
-[2026-02-21 00:30:06] [INFO] [touch-input] Cache refreshed
-[2026-02-21 00:30:20] [WARN] [display-manager] Deprecated API call detected
-[2026-02-21 00:30:34] [WARN] [nav-module] Deprecated API call detected
-[2026-02-21 00:30:48] [CRITICAL] [audio-service] Firmware corruption detected
-[2026-02-21 00:31:02] [ERROR] [nav-module] Authentication failed
-[2026-02-21 00:31:16] [WARN] [media-player] Buffer near capacity
-[2026-02-21 00:31:30] [WARN] [media-player] Retry attempt initiated
-[2026-02-21 00:31:44] [ERROR] [media-player] Timeout waiting for response
-[2026-02-21 00:31:58] [INFO] [bluetooth-ctrl] Connection established
-[2026-02-21 00:32:12] [INFO] [system-updater] Heartbeat OK
-[2026-02-21 00:32:26] [CRITICAL] [media-player] Display driver crash
-[2026-02-21 00:32:40] [WARN] [audio-service] Deprecated API call detected
-[2026-02-21 00:32:54] [INFO] [display-manager] Configuration loaded
-[2026-02-21 00:33:08] [WARN] [media-player] Buffer near capacity
-[2026-02-21 00:33:22] [WARN] [audio-service] High memory usage detected
-[2026-02-21 00:33:36] [WARN] [wifi-manager] Deprecated API call detected
-[2026-02-21 00:33:50] [CRITICAL] [nav-module] Out of memory
-[2026-02-21 00:34:04] [INFO] [bluetooth-ctrl] Connection established
-[2026-02-21 00:34:18] [WARN] [audio-service] Response time exceeded threshold
-[2026-02-21 00:34:32] [WARN] [bluetooth-ctrl] Deprecated API call detected
-[2026-02-21 00:34:46] [INFO] [touch-input] Service started successfully
-[2026-02-21 00:35:00] [WARN] [display-manager] High memory usage detected
-[2026-02-21 00:35:14] [INFO] [nav-module] Configuration loaded
-[2026-02-21 00:35:28] [INFO] [touch-input] Render cyle completed
-[2026-02-21 00:35:42] [WARN] [bluetooth-ctrl] Response time exceeded threshold
-[2026-02-21 00:35:56] [INFO] [wifi-manager] Connection established
-[2026-02-21 00:36:10] [INFO] [nav-module] Connection established
-[2026-02-21 00:36:24] [WARN] [system-updater] High memory usage detected
-[2026-02-21 00:36:38] [INFO] [bluetooth-ctrl] Service started successfully
-[2026-02-21 00:36:52] [ERROR] [nav-module] Authentication failed
-[2026-02-21 00:37:06] [WARN] [display-manager] Buffer near capacity
-[2026-02-21 00:37:20] [INFO] [system-updater] Service started successfully
-[2026-02-21 00:37:34] [INFO] [wifi-manager] Service started successfully
-[2026-02-21 00:37:48] [CRITICAL] [system-updater] Display driver crash
-[2026-02-21 00:38:02] [WARN] [wifi-manager] Deprecated API call detected
-[2026-02-21 00:38:16] [INFO] [wifi-manager] Connection established
-[2026-02-21 00:38:30] [WARN] [audio-service] Buffer near capacity
-[2026-02-21 00:38:44] [CRITICAL] [nav-module] Out of memory
-[2026-02-21 00:38:58] [INFO] [bluetooth-ctrl] Render cyle completed
-[2026-02-21 00:39:12] [INFO] [display-manager] Render cyle completed
-[2026-02-21 00:39:26] [INFO] [display-manager] Connection established
-[2026-02-21 00:39:40] [INFO] [wifi-manager] Render cyle completed
-[2026-02-21 00:39:54] [WARN] [display-manager] High memory usage detected
-[2026-02-21 00:40:08] [WARN] [display-manager] Buffer near capacity
-[2026-02-21 00:40:22] [INFO] [nav-module] Render cyle completed
-[2026-02-21 00:40:36] [CRITICAL] [bluetooth-ctrl] Display driver crash
-[2026-02-21 00:40:50] [INFO] [bluetooth-ctrl] Service started successfully
-[2026-02-21 00:41:04] [ERROR] [nav-module] Timeout waiting for response
-[2026-02-21 00:41:18] [INFO] [nav-module] Connection established
-[2026-02-21 00:41:32] [WARN] [system-updater] Buffer near capacity
-[2026-02-21 00:41:46] [INFO] [nav-module] Configuration loaded
-[2026-02-21 00:42:00] [INFO] [wifi-manager] Render cyle completed
-[2026-02-21 00:42:14] [ERROR] [nav-module] Authentication failed
-[2026-02-21 00:42:28] [INFO] [nav-module] Service started successfully
-[2026-02-21 00:42:42] [WARN] [display-manager] High memory usage detected
-[2026-02-21 00:42:56] [CRITICAL] [media-player] Display driver crash
-[2026-02-21 00:43:10] [INFO] [audio-service] Cache refreshed
-[2026-02-21 00:43:24] [ERROR] [bluetooth-ctrl] File not found
-[2026-02-21 00:43:38] [ERROR] [wifi-manager] Null pointer exception
-[2026-02-21 00:43:52] [ERROR] [media-player] Null pointer exception
-[2026-02-21 00:44:06] [WARN] [nav-module] Retry attempt initiated
-[2026-02-21 00:44:20] [WARN] [display-manager] Response time exceeded threshold
-[2026-02-21 00:44:34] [CRITICAL] [media-player] Out of memory
-[2026-02-21 00:44:48] [INFO] [display-manager] Service started successfully
-[2026-02-21 00:45:02] [ERROR] [media-player] Failed to connect to service
-[2026-02-21 00:45:16] [CRITICAL] [audio-service] Out of memory
-[2026-02-21 00:45:30] [ERROR] [media-player] File not found
-[2026-02-21 00:45:44] [WARN] [wifi-manager] High memory usage detected
-[2026-02-21 00:45:58] [WARN] [system-updater] Retry attempt initiated
-[2026-02-21 00:46:12] [INFO] [nav-module] Render cyle completed
-[2026-02-21 00:46:26] [WARN] [audio-service] Buffer near capacity
-[2026-02-21 00:46:40] [INFO] [audio-service] Heartbeat OK
-[2026-02-21 00:46:54] [ERROR] [nav-module] Failed to connect to service
-[2026-02-21 00:47:08] [INFO] [wifi-manager] Heartbeat OK
-[2026-02-21 00:47:22] [WARN] [wifi-manager] Response time exceeded threshold
-[2026-02-21 00:47:36] [INFO] [display-manager] Heartbeat OK
-[2026-02-21 00:47:50] [INFO] [system-updater] Render cyle completed
-[2026-02-21 00:48:04] [WARN] [bluetooth-ctrl] Deprecated API call detected
-[2026-02-21 00:48:18] [INFO] [touch-input] Render cyle completed
-[2026-02-21 00:48:32] [CRITICAL] [audio-service] Display driver crash
-[2026-02-21 00:48:46] [INFO] [system-updater] Configuration loaded
-[2026-02-21 00:49:00] [INFO] [nav-module] Cache refreshed
-[2026-02-21 00:49:14] [ERROR] [system-updater] Authentication failed
-[2026-02-21 00:49:28] [WARN] [audio-service] Retry attempt initiated
-[2026-02-21 00:49:42] [WARN] [nav-module] High memory usage detected
-[2026-02-21 00:49:56] [ERROR] [nav-module] Timeout waiting for response
-[2026-02-21 00:50:10] [INFO] [system-updater] Connection established
-[2026-02-21 00:50:24] [INFO] [wifi-manager] Cache refreshed
-[2026-02-21 00:50:38] [WARN] [audio-service] High memory usage detected
-[2026-02-21 00:50:52] [INFO] [nav-module] Service started successfully
-[2026-02-21 00:51:06] [CRITICAL] [touch-input] System unresponsive
-[2026-02-21 00:51:20] [INFO] [media-player] Heartbeat OK
-[2026-02-21 00:51:34] [WARN] [system-updater] High memory usage detected
-[2026-02-21 00:51:48] [CRITICAL] [media-player] System unresponsive
-[2026-02-21 00:52:02] [WARN] [audio-service] High memory usage detected
-[2026-02-21 00:52:16] [CRITICAL] [wifi-manager] Kernel panic detected
-[2026-02-21 00:52:30] [WARN] [touch-input] High memory usage detected
-[2026-02-21 00:52:44] [WARN] [bluetooth-ctrl] Response time exceeded threshold
-[2026-02-21 00:52:58] [CRITICAL] [audio-service] System unresponsive
-[2026-02-21 00:53:12] [WARN] [bluetooth-ctrl] High memory usage detected
-[2026-02-21 00:53:26] [WARN] [audio-service] Buffer near capacity
-[2026-02-21 00:53:40] [INFO] [touch-input] Service started successfully
-[2026-02-21 00:53:54] [INFO] [audio-service] Connection established
-[2026-02-21 00:54:08] [WARN] [media-player] High memory usage detected
-[2026-02-21 00:54:22] [WARN] [touch-input] High memory usage detected
-[2026-02-21 00:54:36] [WARN] [bluetooth-ctrl] Deprecated API call detected
-[2026-02-21 00:54:50] [INFO] [media-player] Render cyle completed
-[2026-02-21 00:55:04] [INFO] [display-manager] Service started successfully
-[2026-02-21 00:55:18] [CRITICAL] [bluetooth-ctrl] Display driver crash
-[2026-02-21 00:55:32] [CRITICAL] [bluetooth-ctrl] System unresponsive
-[2026-02-21 00:55:46] [CRITICAL] [bluetooth-ctrl] Kernel panic detected
-[2026-02-21 00:56:00] [CRITICAL] [system-updater] System unresponsive
-[2026-02-21 00:56:14] [WARN] [system-updater] Retry attempt initiated
-[2026-02-21 00:56:28] [INFO] [bluetooth-ctrl] Service started successfully
-[2026-02-21 00:56:42] [CRITICAL] [touch-input] Display driver crash
-[2026-02-21 00:56:56] [INFO] [display-manager] Render cyle completed
-[2026-02-21 00:57:10] [CRITICAL] [touch-input] System unresponsive
-[2026-02-21 00:57:24] [INFO] [nav-module] Service started successfully
-[2026-02-21 00:57:38] [INFO] [media-player] Cache refreshed
-[2026-02-21 00:57:52] [WARN] [audio-service] High memory usage detected
-[2026-02-21 00:58:06] [CRITICAL] [audio-service] Out of memory
-[2026-02-21 00:58:20] [CRITICAL] [media-player] Kernel panic detected
-[2026-02-21 00:58:34] [ERROR] [display-manager] Timeout waiting for response
-[2026-02-21 00:58:48] [INFO] [display-manager] Service started successfully
-[2026-02-21 00:59:02] [INFO] [display-manager] Render cyle completed
-[2026-02-21 00:59:16] [ERROR] [bluetooth-ctrl] File not found
-[2026-02-21 00:59:30] [WARN] [media-player] High memory usage detected
-[2026-02-21 00:59:44] [INFO] [display-manager] Cache refreshed
-[2026-02-21 00:59:58] [WARN] [system-updater] Buffer near capacity
-[2026-02-21 01:00:12] [INFO] [nav-module] Render cyle completed
-[2026-02-21 01:00:26] [ERROR] [display-manager] Failed to connect to service
-[2026-02-21 01:00:40] [INFO] [system-updater] Connection established
-[2026-02-21 01:00:54] [WARN] [media-player] Retry attempt initiated
-[2026-02-21 01:01:08] [INFO] [system-updater] Cache refreshed
-[2026-02-21 01:01:22] [INFO] [nav-module] Render cyle completed
-[2026-02-21 01:01:36] [INFO] [display-manager] Cache refreshed
-[2026-02-21 01:01:50] [WARN] [media-player] Retry attempt initiated
-[2026-02-21 01:02:04] [INFO] [audio-service] Cache refreshed
-[2026-02-21 01:02:18] [INFO] [system-updater] Configuration loaded
-[2026-02-21 01:02:32] [INFO] [system-updater] Heartbeat OK
-[2026-02-21 01:02:46] [CRITICAL] [display-manager] Firmware corruption detected
-[2026-02-21 01:03:00] [WARN] [wifi-manager] Deprecated API call detected
-[2026-02-21 01:03:14] [WARN] [display-manager] High memory usage detected
-[2026-02-21 01:03:28] [INFO] [nav-module] Cache refreshed
-[2026-02-21 01:03:42] [INFO] [wifi-manager] Configuration loaded
-[2026-02-21 01:03:56] [INFO] [audio-service] Connection established
-[2026-02-21 01:04:10] [INFO] [touch-input] Connection established
-[2026-02-21 01:04:24] [INFO] [system-updater] Heartbeat OK
-[2026-02-21 01:04:38] [INFO] [bluetooth-ctrl] Service started successfully
-[2026-02-21 01:04:52] [WARN] [system-updater] Deprecated API call detected
-[2026-02-21 01:05:06] [INFO] [media-player] Connection established
-[2026-02-21 01:05:20] [ERROR] [media-player] File not found
-[2026-02-21 01:05:34] [INFO] [audio-service] Cache refreshed
-[2026-02-21 01:05:48] [INFO] [display-manager] Connection established
-[2026-02-21 01:06:02] [WARN] [display-manager] Deprecated API call detected
-[2026-02-21 01:06:16] [ERROR] [display-manager] Authentication failed
-[2026-02-21 01:06:30] [INFO] [audio-service] Render cyle completed
-[2026-02-21 01:06:44] [INFO] [media-player] Connection established
-[2026-02-21 01:06:58] [ERROR] [system-updater] Timeout waiting for response
-[2026-02-21 01:07:12] [WARN] [media-player] Retry attempt initiated
-[2026-02-21 01:07:26] [INFO] [media-player] Cache refreshed
-[2026-02-21 01:07:40] [INFO] [touch-input] Configuration loaded
-[2026-02-21 01:07:54] [INFO] [media-player] Cache refreshed
-[2026-02-21 01:08:08] [CRITICAL] [wifi-manager] System unresponsive
-[2026-02-21 01:08:22] [INFO] [display-manager] Configuration loaded
-[2026-02-21 01:08:36] [INFO] [audio-service] Configuration loaded
-[2026-02-21 01:08:50] [WARN] [display-manager] Response time exceeded threshold
-[2026-02-21 01:09:04] [CRITICAL] [nav-module] Firmware corruption detected
-[2026-02-21 01:09:18] [INFO] [bluetooth-ctrl] Connection established
-[2026-02-21 01:09:32] [WARN] [system-updater] Response time exceeded threshold
-[2026-02-21 01:09:46] [INFO] [audio-service] Heartbeat OK
-[2026-02-21 01:10:00] [INFO] [system-updater] Service started successfully
-[2026-02-21 01:10:14] [INFO] [system-updater] Connection established
-[2026-02-21 01:10:28] [INFO] [display-manager] Configuration loaded
-[2026-02-21 01:10:42] [ERROR] [media-player] File not found
-[2026-02-21 01:10:56] [INFO] [system-updater] Cache refreshed
-[2026-02-21 01:11:10] [ERROR] [system-updater] Timeout waiting for response
-[2026-02-21 01:11:24] [INFO] [wifi-manager] Configuration loaded
-[2026-02-21 01:11:38] [INFO] [audio-service] Configuration loaded
-[2026-02-21 01:11:52] [WARN] [bluetooth-ctrl] Buffer near capacity
-[2026-02-21 01:12:06] [ERROR] [nav-module] Null pointer exception
-[2026-02-21 01:12:20] [CRITICAL] [media-player] System unresponsive
-[2026-02-21 01:12:34] [ERROR] [nav-module] Authentication failed
-[2026-02-21 01:12:48] [INFO] [media-player] Connection established
-[2026-02-21 01:13:02] [INFO] [display-manager] Cache refreshed
-[2026-02-21 01:13:16] [WARN] [audio-service] Retry attempt initiated
-[2026-02-21 01:13:30] [CRITICAL] [audio-service] Out of memory
-[2026-02-21 01:13:44] [WARN] [wifi-manager] Response time exceeded threshold
-[2026-02-21 01:13:58] [INFO] [media-player] Service started successfully
-[2026-02-21 01:14:12] [INFO] [touch-input] Render cyle completed
-[2026-02-21 01:14:26] [WARN] [wifi-manager] Deprecated API call detected
-[2026-02-21 01:14:40] [WARN] [system-updater] High memory usage detected
-[2026-02-21 01:14:54] [INFO] [bluetooth-ctrl] Cache refreshed
-[2026-02-21 01:15:08] [INFO] [bluetooth-ctrl] Service started successfully
-[2026-02-21 01:15:22] [INFO] [touch-input] Connection established
-[2026-02-21 01:15:36] [ERROR] [audio-service] Timeout waiting for response
-[2026-02-21 01:15:50] [INFO] [display-manager] Configuration loaded
-[2026-02-21 01:16:04] [INFO] [touch-input] Service started successfully
-[2026-02-21 01:16:18] [CRITICAL] [bluetooth-ctrl] Out of memory
-[2026-02-21 01:16:32] [INFO] [media-player] Connection established
-[2026-02-21 01:16:46] [INFO] [system-updater] Connection established
-[2026-02-21 01:17:00] [INFO] [media-player] Service started successfully
-[2026-02-21 01:17:14] [INFO] [display-manager] Configuration loaded
-[2026-02-21 01:17:28] [INFO] [media-player] Cache refreshed
-[2026-02-21 01:17:42] [WARN] [media-player] Response time exceeded threshold
-[2026-02-21 01:17:56] [INFO] [nav-module] Configuration loaded
-[2026-02-21 01:18:10] [INFO] [media-player] Service started successfully
-[2026-02-21 01:18:24] [WARN] [media-player] Retry attempt initiated
-[2026-02-21 01:18:38] [WARN] [nav-module] Buffer near capacity
-[2026-02-21 01:18:52] [INFO] [audio-service] Cache refreshed
-[2026-02-21 01:19:06] [INFO] [audio-service] Render cyle completed
-[2026-02-21 01:19:20] [CRITICAL] [media-player] System unresponsive
-[2026-02-21 01:19:34] [INFO] [system-updater] Service started successfully
-[2026-02-21 01:19:48] [CRITICAL] [audio-service] System unresponsive
-[2026-02-21 01:20:02] [WARN] [display-manager] Buffer near capacity
-[2026-02-21 01:20:16] [INFO] [wifi-manager] Service started successfully
-[2026-02-21 01:20:30] [INFO] [media-player] Heartbeat OK
-[2026-02-21 01:20:44] [INFO] [touch-input] Service started successfully
-[2026-02-21 01:20:58] [INFO] [wifi-manager] Render cyle completed
-[2026-02-21 01:21:12] [ERROR] [nav-module] Timeout waiting for response
-[2026-02-21 01:21:26] [WARN] [touch-input] Response time exceeded threshold
-[2026-02-21 01:21:40] [CRITICAL] [bluetooth-ctrl] Firmware corruption detected
-[2026-02-21 01:21:54] [INFO] [touch-input] Service started successfully
-[2026-02-21 01:22:08] [WARN] [wifi-manager] Buffer near capacity
-[2026-02-21 01:22:22] [INFO] [wifi-manager] Heartbeat OK
-[2026-02-21 01:22:36] [CRITICAL] [nav-module] Firmware corruption detected
-[2026-02-21 01:22:50] [CRITICAL] [display-manager] Out of memory
-[2026-02-21 01:23:04] [INFO] [wifi-manager] Heartbeat OK
-[2026-02-21 01:23:18] [CRITICAL] [bluetooth-ctrl] Kernel panic detected
-[2026-02-21 01:23:32] [INFO] [touch-input] Connection established
-[2026-02-21 01:23:46] [INFO] [nav-module] Heartbeat OK
-[2026-02-21 01:24:00] [ERROR] [display-manager] Failed to connect to service
-[2026-02-21 01:24:14] [WARN] [wifi-manager] Buffer near capacity
-[2026-02-21 01:24:28] [CRITICAL] [bluetooth-ctrl] Firmware corruption detected
-[2026-02-21 01:24:42] [ERROR] [bluetooth-ctrl] Null pointer exception
-[2026-02-21 01:24:56] [INFO] [audio-service] Heartbeat OK
-[2026-02-21 01:25:10] [INFO] [system-updater] Configuration loaded
-[2026-02-21 01:25:24] [ERROR] [nav-module] File not found
-[2026-02-21 01:25:38] [WARN] [system-updater] Response time exceeded threshold
-[2026-02-21 01:25:52] [INFO] [display-manager] Configuration loaded
-[2026-02-21 01:26:06] [INFO] [media-player] Heartbeat OK
-[2026-02-21 01:26:20] [INFO] [media-player] Configuration loaded
-[2026-02-21 01:26:34] [INFO] [wifi-manager] Heartbeat OK
-[2026-02-21 01:26:48] [INFO] [media-player] Service started successfully
-[2026-02-21 01:27:02] [INFO] [touch-input] Cache refreshed
-[2026-02-21 01:27:16] [INFO] [audio-service] Heartbeat OK
-[2026-02-21 01:27:30] [INFO] [wifi-manager] Cache refreshed
-[2026-02-21 01:27:44] [INFO] [wifi-manager] Configuration loaded
-[2026-02-21 01:27:58] [WARN] [media-player] High memory usage detected
-[2026-02-21 01:28:12] [WARN] [system-updater] Response time exceeded threshold
-[2026-02-21 01:28:26] [WARN] [system-updater] Response time exceeded threshold
-[2026-02-21 01:28:40] [ERROR] [media-player] Null pointer exception
-[2026-02-21 01:28:54] [ERROR] [media-player] File not found
-[2026-02-21 01:29:08] [INFO] [nav-module] Service started successfully
-[2026-02-21 01:29:22] [ERROR] [nav-module] Authentication failed
-[2026-02-21 01:29:36] [INFO] [audio-service] Service started successfully
-[2026-02-21 01:29:50] [WARN] [media-player] High memory usage detected
-[2026-02-21 01:30:04] [CRITICAL] [display-manager] Display driver crash
-[2026-02-21 01:30:18] [INFO] [bluetooth-ctrl] Render cyle completed
-[2026-02-21 01:30:32] [ERROR] [bluetooth-ctrl] Authentication failed
-[2026-02-21 01:30:46] [INFO] [wifi-manager] Cache refreshed
-[2026-02-21 01:31:00] [CRITICAL] [touch-input] Out of memory
-[2026-02-21 01:31:14] [WARN] [nav-module] High memory usage detected
-[2026-02-21 01:31:28] [INFO] [system-updater] Render cyle completed
-[2026-02-21 01:31:42] [INFO] [display-manager] Heartbeat OK
-[2026-02-21 01:31:56] [INFO] [system-updater] Render cyle completed
-[2026-02-21 01:32:10] [INFO] [bluetooth-ctrl] Connection established
-[2026-02-21 01:32:24] [WARN] [bluetooth-ctrl] Buffer near capacity
-[2026-02-21 01:32:38] [INFO] [display-manager] Connection established
-[2026-02-21 01:32:52] [WARN] [media-player] Response time exceeded threshold
-[2026-02-21 01:33:06] [ERROR] [bluetooth-ctrl] Null pointer exception
-[2026-02-21 01:33:20] [CRITICAL] [touch-input] Kernel panic detected
-[2026-02-21 01:33:34] [INFO] [touch-input] Connection established
-[2026-02-21 01:33:48] [WARN] [nav-module] Retry attempt initiated
-[2026-02-21 01:34:02] [INFO] [bluetooth-ctrl] Render cyle completed
-[2026-02-21 01:34:16] [WARN] [bluetooth-ctrl] Deprecated API call detected
-[2026-02-21 01:34:30] [WARN] [wifi-manager] High memory usage detected
-[2026-02-21 01:34:44] [WARN] [wifi-manager] High memory usage detected
-[2026-02-21 01:34:58] [INFO] [wifi-manager] Render cyle completed
-[2026-02-21 01:35:12] [CRITICAL] [system-updater] Kernel panic detected
-[2026-02-21 01:35:26] [WARN] [system-updater] Response time exceeded threshold
-[2026-02-21 01:35:40] [INFO] [audio-service] Configuration loaded
-[2026-02-21 01:35:54] [INFO] [audio-service] Heartbeat OK
-[2026-02-21 01:36:08] [CRITICAL] [audio-service] Out of memory
-[2026-02-21 01:36:22] [INFO] [audio-service] Configuration loaded
-[2026-02-21 01:36:36] [CRITICAL] [system-updater] Kernel panic detected
-[2026-02-21 01:36:50] [INFO] [touch-input] Cache refreshed
-[2026-02-21 01:37:04] [INFO] [media-player] Cache refreshed
-[2026-02-21 01:37:18] [CRITICAL] [bluetooth-ctrl] System unresponsive
-[2026-02-21 01:37:32] [WARN] [wifi-manager] Deprecated API call detected
-[2026-02-21 01:37:46] [INFO] [nav-module] Connection established
-[2026-02-21 01:38:00] [CRITICAL] [wifi-manager] Out of memory
-[2026-02-21 01:38:14] [INFO] [display-manager] Connection established
-[2026-02-21 01:38:28] [INFO] [display-manager] Cache refreshed
-[2026-02-21 01:38:42] [INFO] [display-manager] Connection established
-[2026-02-21 01:38:56] [WARN] [audio-service] Deprecated API call detected
-[2026-02-21 01:39:10] [INFO] [display-manager] Cache refreshed
-[2026-02-21 01:39:24] [INFO] [wifi-manager] Configuration loaded
-[2026-02-21 01:39:38] [WARN] [nav-module] Deprecated API call detected
-[2026-02-21 01:39:52] [INFO] [system-updater] Heartbeat OK
-[2026-02-21 01:40:06] [INFO] [display-manager] Connection established
-[2026-02-21 01:40:20] [WARN] [media-player] Retry attempt initiated
-[2026-02-21 01:40:34] [ERROR] [display-manager] Null pointer exception
-[2026-02-21 01:40:48] [CRITICAL] [nav-module] Firmware corruption detected
-[2026-02-21 01:41:02] [WARN] [display-manager] Retry attempt initiated
-[2026-02-21 01:41:16] [WARN] [audio-service] Response time exceeded threshold
-[2026-02-21 01:41:30] [INFO] [bluetooth-ctrl] Cache refreshed
-[2026-02-21 01:41:44] [INFO] [system-updater] Service started successfully
-[2026-02-21 01:41:58] [INFO] [wifi-manager] Service started successfully
-[2026-02-21 01:42:12] [INFO] [wifi-manager] Configuration loaded
-[2026-02-21 01:42:26] [WARN] [audio-service] Retry attempt initiated
-[2026-02-21 01:42:40] [ERROR] [display-manager] Authentication failed
-[2026-02-21 01:42:54] [INFO] [display-manager] Cache refreshed
-[2026-02-21 01:43:08] [INFO] [audio-service] Service started successfully
-[2026-02-21 01:43:22] [INFO] [bluetooth-ctrl] Connection established
-[2026-02-21 01:43:36] [INFO] [system-updater] Configuration loaded
-[2026-02-21 01:43:50] [INFO] [media-player] Service started successfully
-[2026-02-21 01:44:04] [INFO] [display-manager] Cache refreshed
-[2026-02-21 01:44:18] [WARN] [touch-input] Response time exceeded threshold
-[2026-02-21 01:44:32] [ERROR] [touch-input] Timeout waiting for response
-[2026-02-21 01:44:46] [INFO] [bluetooth-ctrl] Heartbeat OK
-[2026-02-21 01:45:00] [WARN] [wifi-manager] Retry attempt initiated
-[2026-02-21 01:45:14] [INFO] [audio-service] Cache refreshed
-[2026-02-21 01:45:28] [CRITICAL] [wifi-manager] Kernel panic detected
-[2026-02-21 01:45:42] [INFO] [media-player] Render cyle completed
-[2026-02-21 01:45:56] [INFO] [display-manager] Connection established
-[2026-02-21 01:46:10] [ERROR] [system-updater] File not found
-[2026-02-21 01:46:24] [WARN] [audio-service] Retry attempt initiated
-[2026-02-21 01:46:38] [INFO] [media-player] Render cyle completed
-[2026-02-21 01:46:52] [CRITICAL] [display-manager] Kernel panic detected
-[2026-02-21 01:47:06] [INFO] [wifi-manager] Cache refreshed
-[2026-02-21 01:47:20] [ERROR] [bluetooth-ctrl] Null pointer exception
-[2026-02-21 01:47:34] [INFO] [wifi-manager] Service started successfully
-[2026-02-21 01:47:48] [INFO] [display-manager] Render cyle completed
-[2026-02-21 01:48:02] [CRITICAL] [touch-input] Firmware corruption detected
-[2026-02-21 01:48:16] [CRITICAL] [nav-module] Firmware corruption detected
-[2026-02-21 01:48:30] [WARN] [nav-module] Retry attempt initiated
-[2026-02-21 01:48:44] [INFO] [media-player] Configuration loaded
-[2026-02-21 01:48:58] [CRITICAL] [audio-service] Kernel panic detected
-[2026-02-21 01:49:12] [INFO] [media-player] Render cyle completed
-[2026-02-21 01:49:26] [INFO] [audio-service] Configuration loaded
-[2026-02-21 01:49:40] [INFO] [display-manager] Cache refreshed
-[2026-02-21 01:49:54] [ERROR] [wifi-manager] Failed to connect to service
-[2026-02-21 01:50:08] [WARN] [wifi-manager] High memory usage detected
-[2026-02-21 01:50:22] [WARN] [wifi-manager] Response time exceeded threshold
-[2026-02-21 01:50:36] [CRITICAL] [system-updater] Kernel panic detected
-[2026-02-21 01:50:50] [INFO] [nav-module] Render cyle completed
-[2026-02-21 01:51:04] [CRITICAL] [bluetooth-ctrl] Firmware corruption detected
-[2026-02-21 01:51:18] [WARN] [media-player] Response time exceeded threshold
-[2026-02-21 01:51:32] [ERROR] [touch-input] Null pointer exception
-[2026-02-21 01:51:46] [CRITICAL] [bluetooth-ctrl] Kernel panic detected
-[2026-02-21 01:52:00] [CRITICAL] [system-updater] Firmware corruption detected
-[2026-02-21 01:52:14] [INFO] [nav-module] Cache refreshed
-[2026-02-21 01:52:28] [INFO] [system-updater] Heartbeat OK
-[2026-02-21 01:52:42] [WARN] [nav-module] High memory usage detected
-[2026-02-21 01:52:56] [WARN] [audio-service] Buffer near capacity
-[2026-02-21 01:53:10] [WARN] [bluetooth-ctrl] Retry attempt initiated
-[2026-02-21 01:53:24] [INFO] [touch-input] Render cyle completed
-[2026-02-21 01:53:38] [ERROR] [display-manager] Timeout waiting for response
-[2026-02-21 01:53:52] [ERROR] [wifi-manager] File not found
-[2026-02-21 01:54:06] [CRITICAL] [system-updater] Firmware corruption detected
-[2026-02-21 01:54:20] [CRITICAL] [wifi-manager] Kernel panic detected
-[2026-02-21 01:54:34] [CRITICAL] [touch-input] Out of memory
-[2026-02-21 01:54:48] [INFO] [system-updater] Configuration loaded
-[2026-02-21 01:55:02] [WARN] [bluetooth-ctrl] High memory usage detected
-[2026-02-21 01:55:16] [INFO] [nav-module] Service started successfully
-[2026-02-21 01:55:30] [INFO] [display-manager] Cache refreshed
-[2026-02-21 01:55:44] [INFO] [system-updater] Service started successfully
-[2026-02-21 01:55:58] [INFO] [nav-module] Service started successfully
-[2026-02-21 01:56:12] [CRITICAL] [nav-module] Out of memory
-[2026-02-21 01:56:26] [INFO] [touch-input] Cache refreshed
-[2026-02-21 01:56:40] [WARN] [wifi-manager] Retry attempt initiated
-[2026-02-21 01:56:54] [CRITICAL] [touch-input] System unresponsive
-[2026-02-21 01:57:08] [INFO] [system-updater] Service started successfully
-[2026-02-21 01:57:22] [CRITICAL] [wifi-manager] System unresponsive
-[2026-02-21 01:57:36] [INFO] [nav-module] Configuration loaded
-[2026-02-21 01:57:50] [WARN] [wifi-manager] High memory usage detected
+[2026-02-27 03:13:56] [INFO] [bluetooth-ctrl] Heartbeat OK
+[2026-02-27 03:14:10] [INFO] [nav-module] Render cyle completed
+[2026-02-27 03:14:24] [INFO] [display-manager] Render cyle completed
+[2026-02-27 03:14:38] [ERROR] [audio-service] Null pointer exception
+[2026-02-27 03:14:52] [INFO] [nav-module] Connection established
+[2026-02-27 03:15:06] [WARN] [media-player] Response time exceeded threshold
+[2026-02-27 03:15:20] [INFO] [wifi-manager] Render cyle completed
+[2026-02-27 03:15:34] [INFO] [bluetooth-ctrl] Cache refreshed
+[2026-02-27 03:15:48] [ERROR] [audio-service] Authentication failed
+[2026-02-27 03:16:02] [WARN] [bluetooth-ctrl] Deprecated API call detected
+[2026-02-27 03:16:16] [ERROR] [nav-module] Authentication failed
+[2026-02-27 03:16:30] [ERROR] [touch-input] File not found
+[2026-02-27 03:16:44] [WARN] [media-player] High memory usage detected
+[2026-02-27 03:16:58] [ERROR] [audio-service] Authentication failed
+[2026-02-27 03:17:12] [WARN] [display-manager] Buffer near capacity
+[2026-02-27 03:17:26] [INFO] [touch-input] Connection established
+[2026-02-27 03:17:40] [WARN] [touch-input] Retry attempt initiated
+[2026-02-27 03:17:54] [CRITICAL] [media-player] Kernel panic detected
+[2026-02-27 03:18:08] [CRITICAL] [audio-service] Firmware corruption detected
+[2026-02-27 03:18:22] [ERROR] [display-manager] Failed to connect to service
+[2026-02-27 03:18:36] [CRITICAL] [media-player] Display driver crash
+[2026-02-27 03:18:50] [WARN] [audio-service] Buffer near capacity
+[2026-02-27 03:19:04] [WARN] [touch-input] Deprecated API call detected
+[2026-02-27 03:19:18] [CRITICAL] [audio-service] Kernel panic detected
+[2026-02-27 03:19:32] [ERROR] [nav-module] Null pointer exception
+[2026-02-27 03:19:46] [WARN] [wifi-manager] Buffer near capacity
+[2026-02-27 03:20:00] [INFO] [wifi-manager] Configuration loaded
+[2026-02-27 03:20:14] [ERROR] [display-manager] Failed to connect to service
+[2026-02-27 03:20:28] [ERROR] [touch-input] Null pointer exception
+[2026-02-27 03:20:42] [INFO] [wifi-manager] Configuration loaded
+[2026-02-27 03:20:56] [INFO] [wifi-manager] Render cyle completed
+[2026-02-27 03:21:10] [ERROR] [touch-input] Failed to connect to service
+[2026-02-27 03:21:24] [WARN] [system-updater] High memory usage detected
+[2026-02-27 03:21:38] [WARN] [audio-service] Retry attempt initiated
+[2026-02-27 03:21:52] [WARN] [audio-service] High memory usage detected
+[2026-02-27 03:22:06] [INFO] [display-manager] Service started successfully
+[2026-02-27 03:22:20] [INFO] [media-player] Configuration loaded
+[2026-02-27 03:22:34] [INFO] [touch-input] Configuration loaded
+[2026-02-27 03:22:48] [WARN] [bluetooth-ctrl] Buffer near capacity
+[2026-02-27 03:23:02] [CRITICAL] [touch-input] Kernel panic detected
+[2026-02-27 03:23:16] [WARN] [display-manager] Retry attempt initiated
+[2026-02-27 03:23:30] [INFO] [bluetooth-ctrl] Cache refreshed
+[2026-02-27 03:23:44] [INFO] [system-updater] Render cyle completed
+[2026-02-27 03:23:58] [INFO] [nav-module] Connection established
+[2026-02-27 03:24:12] [WARN] [audio-service] Buffer near capacity
+[2026-02-27 03:24:26] [WARN] [bluetooth-ctrl] Response time exceeded threshold
+[2026-02-27 03:24:40] [INFO] [audio-service] Configuration loaded
+[2026-02-27 03:24:54] [WARN] [media-player] High memory usage detected
+[2026-02-27 03:25:08] [ERROR] [display-manager] Authentication failed
+[2026-02-27 03:25:22] [INFO] [system-updater] Heartbeat OK
+[2026-02-27 03:25:36] [INFO] [audio-service] Render cyle completed
+[2026-02-27 03:25:50] [WARN] [wifi-manager] High memory usage detected
+[2026-02-27 03:26:04] [ERROR] [nav-module] Failed to connect to service
+[2026-02-27 03:26:18] [CRITICAL] [audio-service] Out of memory
+[2026-02-27 03:26:32] [INFO] [system-updater] Service started successfully
+[2026-02-27 03:26:46] [WARN] [nav-module] Response time exceeded threshold
+[2026-02-27 03:27:00] [WARN] [display-manager] Deprecated API call detected
+[2026-02-27 03:27:14] [ERROR] [wifi-manager] File not found
+[2026-02-27 03:27:28] [INFO] [touch-input] Service started successfully
+[2026-02-27 03:27:42] [ERROR] [touch-input] Failed to connect to service
+[2026-02-27 03:27:56] [INFO] [touch-input] Heartbeat OK
+[2026-02-27 03:28:10] [INFO] [display-manager] Service started successfully
+[2026-02-27 03:28:24] [INFO] [touch-input] Service started successfully
+[2026-02-27 03:28:38] [INFO] [display-manager] Heartbeat OK
+[2026-02-27 03:28:52] [INFO] [display-manager] Cache refreshed
+[2026-02-27 03:29:06] [WARN] [media-player] Buffer near capacity
+[2026-02-27 03:29:20] [CRITICAL] [audio-service] Out of memory
+[2026-02-27 03:29:34] [INFO] [audio-service] Heartbeat OK
+[2026-02-27 03:29:48] [WARN] [media-player] Deprecated API call detected
+[2026-02-27 03:30:02] [INFO] [touch-input] Render cyle completed
+[2026-02-27 03:30:16] [INFO] [wifi-manager] Connection established
+[2026-02-27 03:30:30] [CRITICAL] [media-player] System unresponsive
+[2026-02-27 03:30:44] [CRITICAL] [nav-module] Display driver crash
+[2026-02-27 03:30:58] [INFO] [display-manager] Connection established
+[2026-02-27 03:31:12] [CRITICAL] [touch-input] Firmware corruption detected
+[2026-02-27 03:31:26] [CRITICAL] [bluetooth-ctrl] Out of memory
+[2026-02-27 03:31:40] [ERROR] [bluetooth-ctrl] Timeout waiting for response
+[2026-02-27 03:31:54] [WARN] [display-manager] Response time exceeded threshold
+[2026-02-27 03:32:08] [CRITICAL] [bluetooth-ctrl] Display driver crash
+[2026-02-27 03:32:22] [INFO] [nav-module] Cache refreshed
+[2026-02-27 03:32:36] [INFO] [media-player] Connection established
+[2026-02-27 03:32:50] [INFO] [media-player] Render cyle completed
+[2026-02-27 03:33:04] [INFO] [bluetooth-ctrl] Heartbeat OK
+[2026-02-27 03:33:18] [INFO] [system-updater] Connection established
+[2026-02-27 03:33:32] [INFO] [bluetooth-ctrl] Render cyle completed
+[2026-02-27 03:33:46] [INFO] [system-updater] Heartbeat OK
+[2026-02-27 03:34:00] [INFO] [touch-input] Render cyle completed
+[2026-02-27 03:34:14] [WARN] [audio-service] Deprecated API call detected
+[2026-02-27 03:34:28] [CRITICAL] [touch-input] Display driver crash
+[2026-02-27 03:34:42] [CRITICAL] [bluetooth-ctrl] Display driver crash
+[2026-02-27 03:34:56] [INFO] [bluetooth-ctrl] Heartbeat OK
+[2026-02-27 03:35:10] [INFO] [nav-module] Heartbeat OK
+[2026-02-27 03:35:24] [CRITICAL] [system-updater] Display driver crash
+[2026-02-27 03:35:38] [CRITICAL] [nav-module] Out of memory
+[2026-02-27 03:35:52] [INFO] [touch-input] Render cyle completed
+[2026-02-27 03:36:06] [ERROR] [wifi-manager] Timeout waiting for response
+[2026-02-27 03:36:20] [INFO] [touch-input] Heartbeat OK
+[2026-02-27 03:36:34] [INFO] [media-player] Cache refreshed
+[2026-02-27 03:36:48] [WARN] [display-manager] Response time exceeded threshold
+[2026-02-27 03:37:02] [WARN] [media-player] Buffer near capacity
+[2026-02-27 03:37:16] [INFO] [wifi-manager] Connection established
+[2026-02-27 03:37:30] [WARN] [media-player] High memory usage detected
+[2026-02-27 03:37:44] [WARN] [display-manager] Response time exceeded threshold
+[2026-02-27 03:37:58] [WARN] [audio-service] Retry attempt initiated
+[2026-02-27 03:38:12] [INFO] [system-updater] Render cyle completed
+[2026-02-27 03:38:26] [WARN] [display-manager] Retry attempt initiated
+[2026-02-27 03:38:40] [INFO] [bluetooth-ctrl] Connection established
+[2026-02-27 03:38:54] [CRITICAL] [media-player] Firmware corruption detected
+[2026-02-27 03:39:08] [CRITICAL] [display-manager] Display driver crash
+[2026-02-27 03:39:22] [INFO] [audio-service] Cache refreshed
+[2026-02-27 03:39:36] [WARN] [bluetooth-ctrl] Buffer near capacity
+[2026-02-27 03:39:50] [WARN] [media-player] Response time exceeded threshold
+[2026-02-27 03:40:04] [INFO] [wifi-manager] Render cyle completed
+[2026-02-27 03:40:18] [INFO] [audio-service] Connection established
+[2026-02-27 03:40:32] [INFO] [touch-input] Connection established
+[2026-02-27 03:40:46] [INFO] [media-player] Connection established
+[2026-02-27 03:41:00] [WARN] [touch-input] Deprecated API call detected
+[2026-02-27 03:41:14] [WARN] [bluetooth-ctrl] Response time exceeded threshold
+[2026-02-27 03:41:28] [WARN] [bluetooth-ctrl] Buffer near capacity
+[2026-02-27 03:41:42] [INFO] [touch-input] Render cyle completed
+[2026-02-27 03:41:56] [WARN] [bluetooth-ctrl] Response time exceeded threshold
+[2026-02-27 03:42:10] [ERROR] [touch-input] Null pointer exception
+[2026-02-27 03:42:24] [CRITICAL] [system-updater] Firmware corruption detected
+[2026-02-27 03:42:38] [ERROR] [audio-service] Null pointer exception
+[2026-02-27 03:42:52] [WARN] [display-manager] High memory usage detected
+[2026-02-27 03:43:06] [ERROR] [touch-input] Null pointer exception
+[2026-02-27 03:43:20] [WARN] [system-updater] Retry attempt initiated
+[2026-02-27 03:43:34] [INFO] [system-updater] Heartbeat OK
+[2026-02-27 03:43:48] [INFO] [touch-input] Service started successfully
+[2026-02-27 03:44:02] [CRITICAL] [nav-module] System unresponsive
+[2026-02-27 03:44:16] [INFO] [display-manager] Cache refreshed
+[2026-02-27 03:44:30] [INFO] [touch-input] Render cyle completed
+[2026-02-27 03:44:44] [INFO] [display-manager] Configuration loaded
+[2026-02-27 03:44:58] [INFO] [wifi-manager] Render cyle completed
+[2026-02-27 03:45:12] [CRITICAL] [nav-module] Display driver crash
+[2026-02-27 03:45:26] [INFO] [audio-service] Cache refreshed
+[2026-02-27 03:45:40] [INFO] [touch-input] Cache refreshed
+[2026-02-27 03:45:54] [WARN] [touch-input] Deprecated API call detected
+[2026-02-27 03:46:08] [INFO] [bluetooth-ctrl] Service started successfully
+[2026-02-27 03:46:22] [INFO] [system-updater] Render cyle completed
+[2026-02-27 03:46:36] [CRITICAL] [touch-input] System unresponsive
+[2026-02-27 03:46:50] [ERROR] [audio-service] Timeout waiting for response
+[2026-02-27 03:47:04] [INFO] [media-player] Cache refreshed
+[2026-02-27 03:47:18] [INFO] [system-updater] Configuration loaded
+[2026-02-27 03:47:32] [INFO] [touch-input] Service started successfully
+[2026-02-27 03:47:46] [INFO] [audio-service] Render cyle completed
+[2026-02-27 03:48:00] [WARN] [nav-module] Retry attempt initiated
+[2026-02-27 03:48:14] [WARN] [media-player] Deprecated API call detected
+[2026-02-27 03:48:28] [INFO] [media-player] Heartbeat OK
+[2026-02-27 03:48:42] [INFO] [media-player] Configuration loaded
+[2026-02-27 03:48:56] [WARN] [media-player] High memory usage detected
+[2026-02-27 03:49:10] [CRITICAL] [display-manager] Kernel panic detected
+[2026-02-27 03:49:24] [WARN] [wifi-manager] Retry attempt initiated
+[2026-02-27 03:49:38] [WARN] [nav-module] High memory usage detected
+[2026-02-27 03:49:52] [INFO] [media-player] Cache refreshed
+[2026-02-27 03:50:06] [INFO] [system-updater] Configuration loaded
+[2026-02-27 03:50:20] [ERROR] [audio-service] Null pointer exception
+[2026-02-27 03:50:34] [CRITICAL] [touch-input] System unresponsive
+[2026-02-27 03:50:48] [INFO] [nav-module] Connection established
+[2026-02-27 03:51:02] [WARN] [nav-module] Buffer near capacity
+[2026-02-27 03:51:16] [INFO] [bluetooth-ctrl] Connection established
+[2026-02-27 03:51:30] [INFO] [system-updater] Render cyle completed
+[2026-02-27 03:51:44] [INFO] [touch-input] Connection established
+[2026-02-27 03:51:58] [CRITICAL] [bluetooth-ctrl] Out of memory
+[2026-02-27 03:52:12] [INFO] [bluetooth-ctrl] Service started successfully
+[2026-02-27 03:52:26] [CRITICAL] [audio-service] Out of memory
+[2026-02-27 03:52:40] [INFO] [media-player] Cache refreshed
+[2026-02-27 03:52:54] [WARN] [touch-input] Retry attempt initiated
+[2026-02-27 03:53:08] [WARN] [bluetooth-ctrl] Response time exceeded threshold
+[2026-02-27 03:53:22] [CRITICAL] [bluetooth-ctrl] Kernel panic detected
+[2026-02-27 03:53:36] [WARN] [wifi-manager] Deprecated API call detected
+[2026-02-27 03:53:50] [INFO] [wifi-manager] Service started successfully
+[2026-02-27 03:54:04] [INFO] [system-updater] Connection established
+[2026-02-27 03:54:18] [INFO] [system-updater] Service started successfully
+[2026-02-27 03:54:32] [WARN] [media-player] Retry attempt initiated
+[2026-02-27 03:54:46] [CRITICAL] [audio-service] System unresponsive
+[2026-02-27 03:55:00] [WARN] [display-manager] Buffer near capacity
+[2026-02-27 03:55:14] [ERROR] [display-manager] Timeout waiting for response
+[2026-02-27 03:55:28] [INFO] [bluetooth-ctrl] Service started successfully
+[2026-02-27 03:55:42] [INFO] [touch-input] Connection established
+[2026-02-27 03:55:56] [ERROR] [touch-input] Authentication failed
+[2026-02-27 03:56:10] [ERROR] [audio-service] File not found
+[2026-02-27 03:56:24] [INFO] [display-manager] Connection established
+[2026-02-27 03:56:38] [ERROR] [bluetooth-ctrl] Failed to connect to service
+[2026-02-27 03:56:52] [INFO] [display-manager] Cache refreshed
+[2026-02-27 03:57:06] [INFO] [touch-input] Service started successfully
+[2026-02-27 03:57:20] [INFO] [wifi-manager] Render cyle completed
+[2026-02-27 03:57:34] [INFO] [bluetooth-ctrl] Connection established
+[2026-02-27 03:57:48] [WARN] [system-updater] Deprecated API call detected
+[2026-02-27 03:58:02] [INFO] [system-updater] Heartbeat OK
+[2026-02-27 03:58:16] [WARN] [media-player] Retry attempt initiated
+[2026-02-27 03:58:30] [INFO] [bluetooth-ctrl] Render cyle completed
+[2026-02-27 03:58:44] [INFO] [touch-input] Heartbeat OK
+[2026-02-27 03:58:58] [WARN] [audio-service] Deprecated API call detected
+[2026-02-27 03:59:12] [INFO] [audio-service] Heartbeat OK
+[2026-02-27 03:59:26] [INFO] [system-updater] Configuration loaded
+[2026-02-27 03:59:40] [INFO] [system-updater] Cache refreshed
+[2026-02-27 03:59:54] [WARN] [system-updater] Deprecated API call detected
+[2026-02-27 04:00:08] [INFO] [bluetooth-ctrl] Heartbeat OK
+[2026-02-27 04:00:22] [WARN] [display-manager] Response time exceeded threshold
+[2026-02-27 04:00:36] [INFO] [touch-input] Render cyle completed
+[2026-02-27 04:00:50] [WARN] [nav-module] Buffer near capacity
+[2026-02-27 04:01:04] [INFO] [audio-service] Service started successfully
+[2026-02-27 04:01:18] [INFO] [media-player] Service started successfully
+[2026-02-27 04:01:32] [ERROR] [wifi-manager] Null pointer exception
+[2026-02-27 04:01:46] [INFO] [audio-service] Connection established
+[2026-02-27 04:02:00] [INFO] [display-manager] Connection established
+[2026-02-27 04:02:14] [INFO] [wifi-manager] Heartbeat OK
+[2026-02-27 04:02:28] [ERROR] [wifi-manager] Failed to connect to service
+[2026-02-27 04:02:42] [ERROR] [touch-input] Timeout waiting for response
+[2026-02-27 04:02:56] [WARN] [bluetooth-ctrl] Response time exceeded threshold
+[2026-02-27 04:03:10] [WARN] [audio-service] Response time exceeded threshold
+[2026-02-27 04:03:24] [WARN] [audio-service] Buffer near capacity
+[2026-02-27 04:03:38] [INFO] [audio-service] Connection established
+[2026-02-27 04:03:52] [ERROR] [wifi-manager] Failed to connect to service
+[2026-02-27 04:04:06] [INFO] [touch-input] Cache refreshed
+[2026-02-27 04:04:20] [WARN] [display-manager] Retry attempt initiated
+[2026-02-27 04:04:34] [INFO] [audio-service] Configuration loaded
+[2026-02-27 04:04:48] [INFO] [system-updater] Configuration loaded
+[2026-02-27 04:05:02] [INFO] [touch-input] Cache refreshed
+[2026-02-27 04:05:16] [INFO] [display-manager] Cache refreshed
+[2026-02-27 04:05:30] [CRITICAL] [system-updater] Out of memory
+[2026-02-27 04:05:44] [INFO] [wifi-manager] Cache refreshed
+[2026-02-27 04:05:58] [ERROR] [audio-service] Timeout waiting for response
+[2026-02-27 04:06:12] [INFO] [audio-service] Connection established
+[2026-02-27 04:06:26] [INFO] [audio-service] Render cyle completed
+[2026-02-27 04:06:40] [WARN] [audio-service] Buffer near capacity
+[2026-02-27 04:06:54] [INFO] [audio-service] Service started successfully
+[2026-02-27 04:07:08] [ERROR] [touch-input] Timeout waiting for response
+[2026-02-27 04:07:22] [INFO] [wifi-manager] Service started successfully
+[2026-02-27 04:07:36] [ERROR] [display-manager] File not found
+[2026-02-27 04:07:50] [CRITICAL] [bluetooth-ctrl] Display driver crash
+[2026-02-27 04:08:04] [INFO] [system-updater] Configuration loaded
+[2026-02-27 04:08:18] [CRITICAL] [touch-input] Firmware corruption detected
+[2026-02-27 04:08:32] [INFO] [touch-input] Connection established
+[2026-02-27 04:08:46] [ERROR] [nav-module] Timeout waiting for response
+[2026-02-27 04:09:00] [WARN] [nav-module] High memory usage detected
+[2026-02-27 04:09:14] [INFO] [nav-module] Heartbeat OK
+[2026-02-27 04:09:28] [ERROR] [media-player] Timeout waiting for response
+[2026-02-27 04:09:42] [INFO] [wifi-manager] Service started successfully
+[2026-02-27 04:09:56] [INFO] [display-manager] Cache refreshed
+[2026-02-27 04:10:10] [INFO] [wifi-manager] Cache refreshed
+[2026-02-27 04:10:24] [INFO] [nav-module] Heartbeat OK
+[2026-02-27 04:10:38] [INFO] [touch-input] Connection established
+[2026-02-27 04:10:52] [INFO] [nav-module] Render cyle completed
+[2026-02-27 04:11:06] [ERROR] [system-updater] Failed to connect to service
+[2026-02-27 04:11:20] [WARN] [system-updater] Response time exceeded threshold
+[2026-02-27 04:11:34] [WARN] [media-player] Deprecated API call detected
+[2026-02-27 04:11:48] [INFO] [system-updater] Heartbeat OK
+[2026-02-27 04:12:02] [INFO] [nav-module] Connection established
+[2026-02-27 04:12:16] [INFO] [display-manager] Render cyle completed
+[2026-02-27 04:12:30] [INFO] [touch-input] Cache refreshed
+[2026-02-27 04:12:44] [ERROR] [touch-input] File not found
+[2026-02-27 04:12:58] [INFO] [audio-service] Service started successfully
+[2026-02-27 04:13:12] [ERROR] [wifi-manager] Authentication failed
+[2026-02-27 04:13:26] [INFO] [touch-input] Render cyle completed
+[2026-02-27 04:13:40] [ERROR] [bluetooth-ctrl] Timeout waiting for response
+[2026-02-27 04:13:54] [INFO] [nav-module] Render cyle completed
+[2026-02-27 04:14:08] [WARN] [audio-service] Retry attempt initiated
+[2026-02-27 04:14:22] [WARN] [wifi-manager] Response time exceeded threshold
+[2026-02-27 04:14:36] [WARN] [system-updater] Response time exceeded threshold
+[2026-02-27 04:14:50] [INFO] [display-manager] Connection established
+[2026-02-27 04:15:04] [ERROR] [media-player] File not found
+[2026-02-27 04:15:18] [INFO] [wifi-manager] Render cyle completed
+[2026-02-27 04:15:32] [WARN] [audio-service] Buffer near capacity
+[2026-02-27 04:15:46] [WARN] [nav-module] Deprecated API call detected
+[2026-02-27 04:16:00] [CRITICAL] [nav-module] Display driver crash
+[2026-02-27 04:16:14] [INFO] [nav-module] Render cyle completed
+[2026-02-27 04:16:28] [INFO] [bluetooth-ctrl] Configuration loaded
+[2026-02-27 04:16:42] [INFO] [nav-module] Cache refreshed
+[2026-02-27 04:16:56] [INFO] [media-player] Connection established
+[2026-02-27 04:17:10] [INFO] [display-manager] Heartbeat OK
+[2026-02-27 04:17:24] [INFO] [system-updater] Render cyle completed
+[2026-02-27 04:17:38] [ERROR] [display-manager] Null pointer exception
+[2026-02-27 04:17:52] [INFO] [media-player] Service started successfully
+[2026-02-27 04:18:06] [CRITICAL] [display-manager] Firmware corruption detected
+[2026-02-27 04:18:20] [ERROR] [audio-service] File not found
+[2026-02-27 04:18:34] [INFO] [bluetooth-ctrl] Render cyle completed
+[2026-02-27 04:18:48] [INFO] [touch-input] Service started successfully
+[2026-02-27 04:19:02] [INFO] [audio-service] Cache refreshed
+[2026-02-27 04:19:16] [CRITICAL] [system-updater] System unresponsive
+[2026-02-27 04:19:30] [INFO] [display-manager] Connection established
+[2026-02-27 04:19:44] [WARN] [display-manager] Retry attempt initiated
+[2026-02-27 04:19:58] [INFO] [bluetooth-ctrl] Cache refreshed
+[2026-02-27 04:20:12] [INFO] [audio-service] Connection established
+[2026-02-27 04:20:26] [INFO] [media-player] Render cyle completed
+[2026-02-27 04:20:40] [INFO] [nav-module] Connection established
+[2026-02-27 04:20:54] [INFO] [display-manager] Cache refreshed
+[2026-02-27 04:21:08] [CRITICAL] [wifi-manager] Kernel panic detected
+[2026-02-27 04:21:22] [INFO] [bluetooth-ctrl] Heartbeat OK
+[2026-02-27 04:21:36] [CRITICAL] [nav-module] Firmware corruption detected
+[2026-02-27 04:21:50] [WARN] [audio-service] High memory usage detected
+[2026-02-27 04:22:04] [INFO] [nav-module] Connection established
+[2026-02-27 04:22:18] [CRITICAL] [bluetooth-ctrl] Kernel panic detected
+[2026-02-27 04:22:32] [WARN] [audio-service] Buffer near capacity
+[2026-02-27 04:22:46] [INFO] [audio-service] Service started successfully
+[2026-02-27 04:23:00] [WARN] [system-updater] Deprecated API call detected
+[2026-02-27 04:23:14] [INFO] [nav-module] Cache refreshed
+[2026-02-27 04:23:28] [INFO] [media-player] Heartbeat OK
+[2026-02-27 04:23:42] [INFO] [touch-input] Configuration loaded
+[2026-02-27 04:23:56] [ERROR] [media-player] Timeout waiting for response
+[2026-02-27 04:24:10] [INFO] [media-player] Connection established
+[2026-02-27 04:24:24] [CRITICAL] [display-manager] System unresponsive
+[2026-02-27 04:24:38] [WARN] [bluetooth-ctrl] Retry attempt initiated
+[2026-02-27 04:24:52] [CRITICAL] [wifi-manager] Display driver crash
+[2026-02-27 04:25:06] [INFO] [bluetooth-ctrl] Heartbeat OK
+[2026-02-27 04:25:20] [ERROR] [nav-module] Failed to connect to service
+[2026-02-27 04:25:34] [CRITICAL] [wifi-manager] Out of memory
+[2026-02-27 04:25:48] [WARN] [touch-input] Response time exceeded threshold
+[2026-02-27 04:26:02] [INFO] [touch-input] Connection established
+[2026-02-27 04:26:16] [WARN] [bluetooth-ctrl] Response time exceeded threshold
+[2026-02-27 04:26:30] [ERROR] [media-player] Failed to connect to service
+[2026-02-27 04:26:44] [CRITICAL] [system-updater] Display driver crash
+[2026-02-27 04:26:58] [WARN] [nav-module] High memory usage detected
+[2026-02-27 04:27:12] [CRITICAL] [system-updater] System unresponsive
+[2026-02-27 04:27:26] [INFO] [touch-input] Configuration loaded
+[2026-02-27 04:27:40] [INFO] [bluetooth-ctrl] Render cyle completed
+[2026-02-27 04:27:54] [INFO] [audio-service] Render cyle completed
+[2026-02-27 04:28:08] [INFO] [system-updater] Connection established
+[2026-02-27 04:28:22] [INFO] [touch-input] Cache refreshed
+[2026-02-27 04:28:36] [INFO] [touch-input] Connection established
+[2026-02-27 04:28:50] [ERROR] [system-updater] File not found
+[2026-02-27 04:29:04] [WARN] [bluetooth-ctrl] Deprecated API call detected
+[2026-02-27 04:29:18] [INFO] [touch-input] Connection established
+[2026-02-27 04:29:32] [WARN] [nav-module] High memory usage detected
+[2026-02-27 04:29:46] [ERROR] [audio-service] Failed to connect to service
+[2026-02-27 04:30:00] [WARN] [display-manager] Response time exceeded threshold
+[2026-02-27 04:30:14] [INFO] [wifi-manager] Render cyle completed
+[2026-02-27 04:30:28] [INFO] [bluetooth-ctrl] Heartbeat OK
+[2026-02-27 04:30:42] [WARN] [audio-service] Buffer near capacity
+[2026-02-27 04:30:56] [CRITICAL] [wifi-manager] Out of memory
+[2026-02-27 04:31:10] [INFO] [touch-input] Heartbeat OK
+[2026-02-27 04:31:24] [INFO] [touch-input] Configuration loaded
+[2026-02-27 04:31:38] [WARN] [wifi-manager] Retry attempt initiated
+[2026-02-27 04:31:52] [INFO] [bluetooth-ctrl] Configuration loaded
+[2026-02-27 04:32:06] [WARN] [system-updater] Retry attempt initiated
+[2026-02-27 04:32:20] [WARN] [audio-service] Buffer near capacity
+[2026-02-27 04:32:34] [INFO] [wifi-manager] Cache refreshed
+[2026-02-27 04:32:48] [ERROR] [wifi-manager] File not found
+[2026-02-27 04:33:02] [WARN] [touch-input] High memory usage detected
+[2026-02-27 04:33:16] [WARN] [bluetooth-ctrl] Buffer near capacity
+[2026-02-27 04:33:30] [INFO] [wifi-manager] Service started successfully
+[2026-02-27 04:33:44] [WARN] [audio-service] Retry attempt initiated
+[2026-02-27 04:33:58] [WARN] [touch-input] Response time exceeded threshold
+[2026-02-27 04:34:12] [WARN] [audio-service] Deprecated API call detected
+[2026-02-27 04:34:26] [WARN] [audio-service] High memory usage detected
+[2026-02-27 04:34:40] [CRITICAL] [audio-service] System unresponsive
+[2026-02-27 04:34:54] [WARN] [display-manager] Deprecated API call detected
+[2026-02-27 04:35:08] [INFO] [bluetooth-ctrl] Service started successfully
+[2026-02-27 04:35:22] [WARN] [nav-module] High memory usage detected
+[2026-02-27 04:35:36] [INFO] [system-updater] Connection established
+[2026-02-27 04:35:50] [INFO] [display-manager] Heartbeat OK
+[2026-02-27 04:36:04] [WARN] [system-updater] Response time exceeded threshold
+[2026-02-27 04:36:18] [WARN] [media-player] Retry attempt initiated
+[2026-02-27 04:36:32] [ERROR] [wifi-manager] Failed to connect to service
+[2026-02-27 04:36:46] [WARN] [bluetooth-ctrl] High memory usage detected
+[2026-02-27 04:37:00] [INFO] [nav-module] Cache refreshed
+[2026-02-27 04:37:14] [ERROR] [wifi-manager] Failed to connect to service
+[2026-02-27 04:37:28] [INFO] [touch-input] Configuration loaded
+[2026-02-27 04:37:42] [CRITICAL] [display-manager] Firmware corruption detected
+[2026-02-27 04:37:56] [WARN] [touch-input] Buffer near capacity
+[2026-02-27 04:38:10] [INFO] [media-player] Render cyle completed
+[2026-02-27 04:38:24] [WARN] [system-updater] Response time exceeded threshold
+[2026-02-27 04:38:38] [INFO] [wifi-manager] Connection established
+[2026-02-27 04:38:52] [INFO] [system-updater] Cache refreshed
+[2026-02-27 04:39:06] [INFO] [nav-module] Configuration loaded
+[2026-02-27 04:39:20] [INFO] [nav-module] Service started successfully
+[2026-02-27 04:39:34] [ERROR] [bluetooth-ctrl] Failed to connect to service
+[2026-02-27 04:39:48] [INFO] [bluetooth-ctrl] Configuration loaded
+[2026-02-27 04:40:02] [INFO] [audio-service] Heartbeat OK
+[2026-02-27 04:40:16] [INFO] [wifi-manager] Connection established
+[2026-02-27 04:40:30] [INFO] [audio-service] Connection established
+[2026-02-27 04:40:44] [INFO] [nav-module] Connection established
+[2026-02-27 04:40:58] [INFO] [system-updater] Service started successfully
+[2026-02-27 04:41:12] [WARN] [bluetooth-ctrl] Response time exceeded threshold
+[2026-02-27 04:41:26] [INFO] [touch-input] Heartbeat OK
+[2026-02-27 04:41:40] [ERROR] [audio-service] File not found
+[2026-02-27 04:41:54] [ERROR] [bluetooth-ctrl] Failed to connect to service
+[2026-02-27 04:42:08] [INFO] [wifi-manager] Cache refreshed
+[2026-02-27 04:42:22] [INFO] [wifi-manager] Configuration loaded
+[2026-02-27 04:42:36] [CRITICAL] [media-player] Firmware corruption detected
+[2026-02-27 04:42:50] [WARN] [audio-service] Response time exceeded threshold
+[2026-02-27 04:43:04] [INFO] [touch-input] Heartbeat OK
+[2026-02-27 04:43:18] [INFO] [system-updater] Heartbeat OK
+[2026-02-27 04:43:32] [INFO] [wifi-manager] Cache refreshed
+[2026-02-27 04:43:46] [INFO] [system-updater] Heartbeat OK
+[2026-02-27 04:44:00] [WARN] [bluetooth-ctrl] High memory usage detected
+[2026-02-27 04:44:14] [WARN] [system-updater] Buffer near capacity
+[2026-02-27 04:44:28] [WARN] [nav-module] Response time exceeded threshold
+[2026-02-27 04:44:42] [INFO] [media-player] Heartbeat OK
+[2026-02-27 04:44:56] [INFO] [system-updater] Cache refreshed
+[2026-02-27 04:45:10] [INFO] [media-player] Heartbeat OK
+[2026-02-27 04:45:24] [WARN] [audio-service] Deprecated API call detected
+[2026-02-27 04:45:38] [WARN] [nav-module] High memory usage detected
+[2026-02-27 04:45:52] [INFO] [touch-input] Heartbeat OK
+[2026-02-27 04:46:06] [CRITICAL] [system-updater] Out of memory
+[2026-02-27 04:46:20] [WARN] [audio-service] Deprecated API call detected
+[2026-02-27 04:46:34] [INFO] [bluetooth-ctrl] Service started successfully
+[2026-02-27 04:46:48] [INFO] [bluetooth-ctrl] Heartbeat OK
+[2026-02-27 04:47:02] [WARN] [wifi-manager] Response time exceeded threshold
+[2026-02-27 04:47:16] [INFO] [display-manager] Cache refreshed
+[2026-02-27 04:47:30] [INFO] [audio-service] Cache refreshed
+[2026-02-27 04:47:44] [INFO] [bluetooth-ctrl] Configuration loaded
+[2026-02-27 04:47:58] [WARN] [audio-service] Response time exceeded threshold
+[2026-02-27 04:48:12] [INFO] [media-player] Cache refreshed
+[2026-02-27 04:48:26] [ERROR] [nav-module] Null pointer exception
+[2026-02-27 04:48:40] [INFO] [system-updater] Service started successfully
+[2026-02-27 04:48:54] [INFO] [wifi-manager] Configuration loaded
+[2026-02-27 04:49:08] [INFO] [nav-module] Connection established
+[2026-02-27 04:49:22] [ERROR] [wifi-manager] Timeout waiting for response
+[2026-02-27 04:49:36] [INFO] [touch-input] Render cyle completed
+[2026-02-27 04:49:50] [CRITICAL] [system-updater] Kernel panic detected
+[2026-02-27 04:50:04] [ERROR] [nav-module] Null pointer exception
+[2026-02-27 04:50:18] [WARN] [wifi-manager] Retry attempt initiated
+[2026-02-27 04:50:32] [INFO] [display-manager] Cache refreshed
+[2026-02-27 04:50:46] [ERROR] [media-player] Authentication failed
+[2026-02-27 04:51:00] [INFO] [system-updater] Connection established
+[2026-02-27 04:51:14] [ERROR] [audio-service] Timeout waiting for response
+[2026-02-27 04:51:28] [WARN] [media-player] High memory usage detected
+[2026-02-27 04:51:42] [INFO] [display-manager] Cache refreshed
+[2026-02-27 04:51:56] [INFO] [wifi-manager] Service started successfully
+[2026-02-27 04:52:10] [CRITICAL] [audio-service] Out of memory
+[2026-02-27 04:52:24] [INFO] [audio-service] Cache refreshed
+[2026-02-27 04:52:38] [INFO] [nav-module] Render cyle completed
+[2026-02-27 04:52:52] [INFO] [audio-service] Service started successfully
+[2026-02-27 04:53:06] [INFO] [wifi-manager] Connection established
+[2026-02-27 04:53:20] [WARN] [bluetooth-ctrl] High memory usage detected
+[2026-02-27 04:53:34] [INFO] [wifi-manager] Render cyle completed
+[2026-02-27 04:53:48] [INFO] [system-updater] Connection established
+[2026-02-27 04:54:02] [WARN] [nav-module] Deprecated API call detected
+[2026-02-27 04:54:16] [ERROR] [nav-module] Null pointer exception
+[2026-02-27 04:54:30] [WARN] [display-manager] Retry attempt initiated
+[2026-02-27 04:54:44] [INFO] [system-updater] Service started successfully
+[2026-02-27 04:54:58] [CRITICAL] [nav-module] Kernel panic detected
+[2026-02-27 04:55:12] [ERROR] [audio-service] Failed to connect to service
+[2026-02-27 04:55:26] [CRITICAL] [touch-input] Kernel panic detected
+[2026-02-27 04:55:40] [ERROR] [wifi-manager] Authentication failed
+[2026-02-27 04:55:54] [INFO] [display-manager] Service started successfully
+[2026-02-27 04:56:08] [INFO] [nav-module] Cache refreshed
+[2026-02-27 04:56:22] [INFO] [display-manager] Service started successfully
+[2026-02-27 04:56:36] [INFO] [bluetooth-ctrl] Connection established
+[2026-02-27 04:56:50] [WARN] [nav-module] Deprecated API call detected
+[2026-02-27 04:57:04] [ERROR] [wifi-manager] Timeout waiting for response
+[2026-02-27 04:57:18] [INFO] [nav-module] Cache refreshed
+[2026-02-27 04:57:32] [INFO] [display-manager] Connection established
+[2026-02-27 04:57:46] [INFO] [nav-module] Heartbeat OK
+[2026-02-27 04:58:00] [ERROR] [bluetooth-ctrl] Failed to connect to service
+[2026-02-27 04:58:14] [WARN] [touch-input] Deprecated API call detected
+[2026-02-27 04:58:28] [INFO] [nav-module] Connection established
+[2026-02-27 04:58:42] [INFO] [media-player] Heartbeat OK
+[2026-02-27 04:58:56] [INFO] [system-updater] Render cyle completed
+[2026-02-27 04:59:10] [CRITICAL] [media-player] System unresponsive
+[2026-02-27 04:59:24] [INFO] [wifi-manager] Heartbeat OK
+[2026-02-27 04:59:38] [WARN] [media-player] High memory usage detected
+[2026-02-27 04:59:52] [INFO] [display-manager] Configuration loaded
+[2026-02-27 05:00:06] [ERROR] [touch-input] File not found
+[2026-02-27 05:00:20] [INFO] [touch-input] Service started successfully
+[2026-02-27 05:00:34] [INFO] [nav-module] Service started successfully
+[2026-02-27 05:00:48] [INFO] [media-player] Service started successfully
+[2026-02-27 05:01:02] [INFO] [media-player] Render cyle completed
+[2026-02-27 05:01:16] [INFO] [wifi-manager] Render cyle completed
+[2026-02-27 05:01:30] [INFO] [audio-service] Connection established
+[2026-02-27 05:01:44] [WARN] [media-player] Deprecated API call detected
+[2026-02-27 05:01:58] [ERROR] [media-player] Failed to connect to service
+[2026-02-27 05:02:12] [INFO] [audio-service] Heartbeat OK
+[2026-02-27 05:02:26] [WARN] [audio-service] Response time exceeded threshold
+[2026-02-27 05:02:40] [INFO] [wifi-manager] Configuration loaded
+[2026-02-27 05:02:54] [INFO] [wifi-manager] Connection established
+[2026-02-27 05:03:08] [INFO] [nav-module] Heartbeat OK
+[2026-02-27 05:03:22] [CRITICAL] [system-updater] Out of memory
+[2026-02-27 05:03:36] [WARN] [wifi-manager] Deprecated API call detected
+[2026-02-27 05:03:50] [WARN] [wifi-manager] Buffer near capacity
+[2026-02-27 05:04:04] [INFO] [touch-input] Render cyle completed
+[2026-02-27 05:04:18] [ERROR] [wifi-manager] File not found
+[2026-02-27 05:04:32] [CRITICAL] [nav-module] Out of memory
+[2026-02-27 05:04:46] [INFO] [system-updater] Heartbeat OK
+[2026-02-27 05:05:00] [INFO] [nav-module] Service started successfully
+[2026-02-27 05:05:14] [WARN] [media-player] Retry attempt initiated
+[2026-02-27 05:05:28] [INFO] [media-player] Connection established
+[2026-02-27 05:05:42] [INFO] [media-player] Connection established
+[2026-02-27 05:05:56] [INFO] [media-player] Connection established
+[2026-02-27 05:06:10] [INFO] [display-manager] Connection established
+[2026-02-27 05:06:24] [CRITICAL] [wifi-manager] Firmware corruption detected
+[2026-02-27 05:06:38] [INFO] [bluetooth-ctrl] Configuration loaded
+[2026-02-27 05:06:52] [INFO] [wifi-manager] Configuration loaded
+[2026-02-27 05:07:06] [INFO] [nav-module] Configuration loaded
+[2026-02-27 05:07:20] [INFO] [media-player] Configuration loaded
+[2026-02-27 05:07:34] [INFO] [audio-service] Connection established
+[2026-02-27 05:07:48] [INFO] [display-manager] Cache refreshed
+[2026-02-27 05:08:02] [INFO] [wifi-manager] Configuration loaded
+[2026-02-27 05:08:16] [ERROR] [audio-service] File not found
+[2026-02-27 05:08:30] [WARN] [nav-module] High memory usage detected
+[2026-02-27 05:08:44] [INFO] [system-updater] Configuration loaded
+[2026-02-27 05:08:58] [CRITICAL] [display-manager] Out of memory
+[2026-02-27 05:09:12] [ERROR] [media-player] Failed to connect to service
+[2026-02-27 05:09:26] [INFO] [media-player] Render cyle completed
+[2026-02-27 05:09:40] [CRITICAL] [nav-module] Out of memory
+[2026-02-27 05:09:54] [WARN] [system-updater] Retry attempt initiated
+[2026-02-27 05:10:08] [CRITICAL] [audio-service] Display driver crash
+[2026-02-27 05:10:22] [INFO] [system-updater] Connection established

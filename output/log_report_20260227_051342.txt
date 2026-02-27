@@ -1,0 +1,87 @@
+===== INFOTAINMENT LOG ANALYSIS REPORT =====
+Generated: Fri Feb 27 05:13:42 AM UTC 2026
+Source: sample-logs/infotainment.log
+Total entries: 500
+
+--- Severity Breakdown ---
+INFO: 254
+WARN: 121
+ERROR: 67
+CRITICAL: 58
+
+--- Errors by Component ---
+     23 audio-service
+     18 wifi-manager
+     18 touch-input
+     17 nav-module
+     13 media-player
+     13 bluetooth-ctrl
+     12 display-manager
+     11 system-updater
+
+--- Critical Events --- (Full Details) ---
+[2026-02-27 03:17:54] [CRITICAL] [media-player] Kernel panic detected
+[2026-02-27 03:18:08] [CRITICAL] [audio-service] Firmware corruption detected
+[2026-02-27 03:18:36] [CRITICAL] [media-player] Display driver crash
+[2026-02-27 03:19:18] [CRITICAL] [audio-service] Kernel panic detected
+[2026-02-27 03:23:02] [CRITICAL] [touch-input] Kernel panic detected
+[2026-02-27 03:26:18] [CRITICAL] [audio-service] Out of memory
+[2026-02-27 03:29:20] [CRITICAL] [audio-service] Out of memory
+[2026-02-27 03:30:30] [CRITICAL] [media-player] System unresponsive
+[2026-02-27 03:30:44] [CRITICAL] [nav-module] Display driver crash
+[2026-02-27 03:31:12] [CRITICAL] [touch-input] Firmware corruption detected
+[2026-02-27 03:31:26] [CRITICAL] [bluetooth-ctrl] Out of memory
+[2026-02-27 03:32:08] [CRITICAL] [bluetooth-ctrl] Display driver crash
+[2026-02-27 03:34:28] [CRITICAL] [touch-input] Display driver crash
+[2026-02-27 03:34:42] [CRITICAL] [bluetooth-ctrl] Display driver crash
+[2026-02-27 03:35:24] [CRITICAL] [system-updater] Display driver crash
+[2026-02-27 03:35:38] [CRITICAL] [nav-module] Out of memory
+[2026-02-27 03:38:54] [CRITICAL] [media-player] Firmware corruption detected
+[2026-02-27 03:39:08] [CRITICAL] [display-manager] Display driver crash
+[2026-02-27 03:42:24] [CRITICAL] [system-updater] Firmware corruption detected
+[2026-02-27 03:44:02] [CRITICAL] [nav-module] System unresponsive
+[2026-02-27 03:45:12] [CRITICAL] [nav-module] Display driver crash
+[2026-02-27 03:46:36] [CRITICAL] [touch-input] System unresponsive
+[2026-02-27 03:49:10] [CRITICAL] [display-manager] Kernel panic detected
+[2026-02-27 03:50:34] [CRITICAL] [touch-input] System unresponsive
+[2026-02-27 03:51:58] [CRITICAL] [bluetooth-ctrl] Out of memory
+[2026-02-27 03:52:26] [CRITICAL] [audio-service] Out of memory
+[2026-02-27 03:53:22] [CRITICAL] [bluetooth-ctrl] Kernel panic detected
+[2026-02-27 03:54:46] [CRITICAL] [audio-service] System unresponsive
+[2026-02-27 04:05:30] [CRITICAL] [system-updater] Out of memory
+[2026-02-27 04:07:50] [CRITICAL] [bluetooth-ctrl] Display driver crash
+[2026-02-27 04:08:18] [CRITICAL] [touch-input] Firmware corruption detected
+[2026-02-27 04:16:00] [CRITICAL] [nav-module] Display driver crash
+[2026-02-27 04:18:06] [CRITICAL] [display-manager] Firmware corruption detected
+[2026-02-27 04:19:16] [CRITICAL] [system-updater] System unresponsive
+[2026-02-27 04:21:08] [CRITICAL] [wifi-manager] Kernel panic detected
+[2026-02-27 04:21:36] [CRITICAL] [nav-module] Firmware corruption detected
+[2026-02-27 04:22:18] [CRITICAL] [bluetooth-ctrl] Kernel panic detected
+[2026-02-27 04:24:24] [CRITICAL] [display-manager] System unresponsive
+[2026-02-27 04:24:52] [CRITICAL] [wifi-manager] Display driver crash
+[2026-02-27 04:25:34] [CRITICAL] [wifi-manager] Out of memory
+[2026-02-27 04:26:44] [CRITICAL] [system-updater] Display driver crash
+[2026-02-27 04:27:12] [CRITICAL] [system-updater] System unresponsive
+[2026-02-27 04:30:56] [CRITICAL] [wifi-manager] Out of memory
+[2026-02-27 04:34:40] [CRITICAL] [audio-service] System unresponsive
+[2026-02-27 04:37:42] [CRITICAL] [display-manager] Firmware corruption detected
+[2026-02-27 04:42:36] [CRITICAL] [media-player] Firmware corruption detected
+[2026-02-27 04:46:06] [CRITICAL] [system-updater] Out of memory
+[2026-02-27 04:49:50] [CRITICAL] [system-updater] Kernel panic detected
+[2026-02-27 04:52:10] [CRITICAL] [audio-service] Out of memory
+[2026-02-27 04:54:58] [CRITICAL] [nav-module] Kernel panic detected
+[2026-02-27 04:55:26] [CRITICAL] [touch-input] Kernel panic detected
+[2026-02-27 04:59:10] [CRITICAL] [media-player] System unresponsive
+[2026-02-27 05:03:22] [CRITICAL] [system-updater] Out of memory
+[2026-02-27 05:04:32] [CRITICAL] [nav-module] Out of memory
+[2026-02-27 05:06:24] [CRITICAL] [wifi-manager] Firmware corruption detected
+[2026-02-27 05:08:58] [CRITICAL] [display-manager] Out of memory
+[2026-02-27 05:09:40] [CRITICAL] [nav-module] Out of memory
+[2026-02-27 05:10:08] [CRITICAL] [audio-service] Display driver crash
+
+--- Most Active Error Components (Top 5) ---
+     23 audio-service
+     18 wifi-manager
+     18 touch-input
+     17 nav-module
+     13 media-player

@@ -1,0 +1,71 @@
+Timestamp: Fri Feb 27 05:13:42 AM UTC 2026
+Hostname: mateosserver
+Kernel: 6.8.0-100-generic
+Uptime: up 1 day, 3 hours, 33 minutes
+
+--- CPU Usage (Top 10 Processes) ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+mmelgoza    1823  4.9 23.4 5625592 938140 ?      Ssl  Feb26  82:14 /usr/bin/gnome-shell
+mmelgoza    3071  0.3  2.2 749556 90288 ?        Ssl  Feb26   5:27 /usr/libexec/gnome-terminal-server
+mmelgoza   34029  0.2  6.6 2316476 264476 ?      Sl   04:51   0:03 /usr/bin/gnome-control-center
+mmelgoza   34278  0.1  2.0 2974592 81560 ?       Sl   05:08   0:00 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+root       34382  0.1  0.1  16956  6880 ?        Ss   05:13   0:00 /usr/lib/systemd/systemd-hostnamed
+mmelgoza    1912  0.0  0.2 387000 11760 ?        Ssl  Feb26   1:01 /usr/bin/ibus-daemon --panel disable
+systemd+     602  0.0  0.1  17228  6996 ?        Ss   Feb26   0:56 /usr/lib/systemd/systemd-oomd
+root       33846  0.0  0.0      0     0 ?        I    04:34   0:01 [kworker/u8:0-events_unbound]
+root       34357  0.0  0.0      0     0 ?        I    05:10   0:00 [kworker/0:1-events]
+root       34065  0.0  0.0      0     0 ?        I    04:51   0:00 [kworker/u8:4-events_power_efficient]
+
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.9Gi       265Mi       179Mi       2.1Gi       2.0Gi
+Swap:          2.7Gi       6.3Mi       2.7Gi
+
+--- Top Memory Consumers ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+mmelgoza    1823  4.9 23.4 5625592 938140 ?      Ssl  Feb26  82:14 /usr/bin/gnome-shell
+mmelgoza   34029  0.2  6.6 2316476 264476 ?      Sl   04:51   0:03 /usr/bin/gnome-control-center
+mmelgoza    2372  0.0  2.5 1421768 100564 ?      Sl   Feb26   0:00 /usr/libexec/mutter-x11-frames
+mmelgoza    3071  0.3  2.2 749556 90288 ?        Rsl  Feb26   5:27 /usr/libexec/gnome-terminal-server
+mmelgoza    2297  0.0  2.0 648376 82376 ?        Ssl  Feb26   0:00 /usr/libexec/gsd-xsettings
+
+--- USB Devices ---
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 0627:0001 Adomax Technology Co., Ltd QEMU Tablet
+Bus 001 Device 003: ID 0627:0001 Adomax Technology Co., Ltd QEMU Tablet
+Bus 001 Device 004: ID 0627:0001 Adomax Technology Co., Ltd QEMU Tablet
+Bus 001 Device 005: ID 0409:55aa NEC Corp. Hub
+Bus 001 Device 006: ID 46f4:0001 QEMU QEMU USB HARDDRIVE
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+
+--- Network Interfaces ---
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 66:08:0c:07:2b:35 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.64.3/24 brd 192.168.64.255 scope global dynamic noprefixroute enp0s1
+       valid_lft 2397sec preferred_lft 2397sec
+    inet6 fdd7:487e:91bf:5c1c:8a31:11de:cca3:340e/64 scope global temporary dynamic 
+       valid_lft 520800sec preferred_lft 2328sec
+    inet6 fdd7:487e:91bf:5c1c:6408:cff:fe07:2b35/64 scope global dynamic mngtmpaddr 
+       valid_lft 2591907sec preferred_lft 604707sec
+    inet6 fe80::6408:cff:fe07:2b35/64 scope link 
+       valid_lft forever preferred_lft forever
+
+--- Recent Kernel Messages (Last 20) ---
+
+--- Failed Systemd Services ---
+  UNIT                                 LOAD   ACTIVE SUB    DESCRIPTION
+● systemd-networkd-wait-online.service loaded failed failed Wait for Network to be Configured
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+1 loaded units listed.
